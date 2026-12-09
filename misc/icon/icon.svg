@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <rect width="1000" height="1000" rx="230" fill="#0a6f7a"/>
+  <!-- scanner: a ring on a base -->
+  <rect x="230" y="730" width="540" height="90" rx="40" fill="#ffffff"/>
+  <circle cx="500" cy="460" r="340" fill="#ffffff"/>
+  <circle cx="500" cy="460" r="215" fill="#06434a"/>
+  <circle cx="500" cy="460" r="250" fill="none" stroke="#0a6f7a" stroke-width="16"/>
+  <!-- brain in the bore -->
+  <g fill="none" stroke="#7fd3dc" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M500 330 C448 305 383 330 378 385 C343 407 343 467 378 488 C383 540 448 560 500 535 C552 560 617 540 622 488 C657 467 657 407 622 385 C617 330 552 305 500 330 Z"/>
+    <path d="M500 330 V535"/>
+    <path d="M440 390 Q462 425 432 455"/>
+    <path d="M560 390 Q538 425 568 455"/>
+  </g>
+  <!-- patient table sliding into the bore -->
+  <rect x="120" y="590" width="760" height="44" rx="22" fill="#7fd3dc"/>
+</svg>
