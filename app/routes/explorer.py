@@ -3,6 +3,10 @@ to HTML, and the exam cards. Everything is read from content/ per request
 (app/explorer/content.py), so an edited card or document shows on the next
 load. Anyone signed in may read it, by browser or by API key, and each route is
 a read-only MCP tool.
+
+The explorer keeps nothing per person: its documents and cards are the
+server's own files, the same for everyone. A copy or mirror of an account
+(app/models/user_data.py) says so rather than leaving it unexplained.
 """
 from __future__ import annotations
 
@@ -14,9 +18,14 @@ from starlette.requests import Request
 from app.apidocs import PATH, Reply, route
 from app.apidocs import Request as RequestType
 from app.explorer import content
+from app.models.user_data import register_user_data_not_copied
 from app.routes.helpers import Refused
 
 TAG = "Explorer"
+
+register_user_data_not_copied(
+    "explorer", "the explorer's documents and exam cards are the server's own content, the same for everyone"
+)
 
 
 class DocMeta(Reply):
